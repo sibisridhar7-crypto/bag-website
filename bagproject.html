@@ -1,0 +1,637 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <title>Bag website</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+    integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <link rel="stylesheet" href="bagcss.css">
+
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css" />
+
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+    integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+    integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+
+<body style="overflow-x: hidden;">
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+    crossorigin="anonymous"></script>
+
+  <header class="sticky-top">
+    <div class="row">
+      <nav class="navbar navbar-expand-lg navbar-custom bg-dark py-4">
+        <div class="container-fluid">
+
+          <!-- LOGO -->
+          <a class="navbar-brand px-4" href="#"><img src="images/logo.svg" alt=""></a>
+
+          <!-- TOGGLER BUTTON -->
+          <button class="navbar-toggler text-white border-0 bg-light" type="button" data-bs-toggle="collapse"
+            data-bs-target="#mainNav">
+            <span class="navbar-toggler-icon"></span>
+          </button>
+
+          <!-- MENU ITEMS -->
+          <div class="collapse navbar-collapse justify-content-center" id="mainNav">
+
+            <ul class="navbar-nav mb-2 mb-lg-0">
+
+              <li class="nav-item">
+                <a class="nav-link active text-white px-4" href="#">HOME</a>
+              </li>
+
+              <li class="nav-item dropdown">
+                <a class="nav-link dropdown-toggle text-white" href="#" data-bs-toggle="dropdown">SHOP</a>
+                <ul class="dropdown-menu">
+                  <li><a class="dropdown-item" href="#">Shop Layout</a></li>
+                  <li><a class="dropdown-item" href="#">Shop Sidebar</a></li>
+                  <li><a class="dropdown-item" href="#">Shop Single</a></li>
+                </ul>
+              </li>
+
+
+              <li class="nav-item dropdown">
+                <a class="nav-link dropdown-toggle text-white" href="#" data-bs-toggle="dropdown">BLOG</a>
+                <ul class="dropdown-menu">
+                  <li><a class="dropdown-item" href="#">Blog Grid</a></li>
+                  <li><a class="dropdown-item" href="#">Blog List</a></li>
+                  <li><a class="dropdown-item" href="#">Blog Single</a></li>
+                </ul>
+              </li>
+
+
+              <li class="nav-item dropdown">
+                <a class="nav-link dropdown-toggle text-white" href="#" data-bs-toggle="dropdown">PAGES</a>
+                <ul class="dropdown-menu">
+                  <li><a class="dropdown-item" href="#">About</a></li>
+                   <li><a class="dropdown-item" href="http://127.0.0.1:5500/bagcartpage.html">Cart</a></li>
+                  <li><a class="dropdown-item" href="#">FAQ</a></li>
+                  <li><a class="dropdown-item" href="#">404 Page</a></li>
+                </ul>
+              </li>
+
+
+              <li class="nav-item">
+                <a class="nav-link active text-white" href="#">BLOG</a>
+              </li>
+
+              <li class="nav-item">
+                <a class="nav-link text-white" href="#">CONTACT</a>
+              </li>
+
+            </ul>
+
+
+            <div class="d-flex align-items-center ms-lg-4 mt-3 mt-lg-0">
+
+              <a href="#" class="get-pro me-3 text-white"
+              style="text-decoration: none; border-radius: 30px; border: 1px solid white; padding: 10px 20px;">GET PRO</a>
+
+
+            </div>
+
+          </div>
+          <div class="icons">
+            <i class="fa-solid fa-circle-user"  data-bs-toggle="offcanvas" data-bs-target="#offcanvasRight" style="color: white;">
+            </i>
+            <i class="fa-regular fa-heart" style="color: white;"></i>
+            <i class="fa-solid fa-basket-shopping" style="color: white;"></i>
+            <i class="fa-solid fa-magnifying-glass" style="color: white;"></i>
+
+          </div>
+        </div>
+
+      </nav>
+
+
+<div class="offcanvas offcanvas-end" tabindex="-1" id="offcanvasRight" aria-labelledby="offcanvasRightLabel">
+  <div class="offcanvas-header">
+    <h5 class="offcanvas-title" id="offcanvasRightLabel"></h5>
+    <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+  </div>
+ <div class="offcanvas-body">
+<form>
+ <div class="container" style="max-width:400px;">
+
+    <input type="text" class="form-control mb-3" placeholder="Username or Email Address *">
+
+    <input type="password" class="form-control mb-3" placeholder="Password">
+
+    <div class="d-flex justify-content-between mb-3">
+        <div>
+            <input type="checkbox" id="remember"> 
+            <label for="remember">Remember me</label>
+        </div>
+        <a href="#" class="text-secondary" style="text-decoration:none;">Forgot your password?</a>
+    </div>
+
+    <button class="btn w-100 mb-2" 
+            style="background:rgb(120, 92, 74) ; color:white; font-weight:500;">
+        Login
+    </button>
+
+    <button class="btn w-100" 
+            style="border:1px solid #b39a8c; color:#b39a8c;">
+       
+      <a href="http://127.0.0.1:5500/bagpageregisterform.html" style="text-decoration: none; color: #9c7760;"> Register</a>
+    </button>
+
+</div>
+</form>
+</div>
+</div>
+
+
+      
+  </header>
+
+  <section>
+
+    <div id="carouselExampleAutoplaying" class="carousel slide" data-bs-ride="carousel">
+      <div class="carousel-inner">
+        <div class="carousel-item active">
+          <img src="images/banner-large-image1.jpg" class="d-block w-100" alt="bag1">
+          <div class="card-img-overlay">
+            <h1 class="card-title text-light text-center animate__animated animate__fadeInUp"
+              style="font-size: 100px; font-family: sans-serif;">Timeless <br>Elegance</h1>
+            <p class="card-text text-light text-center  animate__animated animate__fadeInUp mt-5"
+              style="font-size: 18px; font-family: sans-serif;"">Sed condimentum ipsum, ultrices in aliquam ac hendrerit diam praesent. Ac dui convallis <br> elit odio eget a commodo. Commodo eget natoque aliquam vitae pellentesque euismod <br> suscipit id vulputate</p>
+    <div class=" d-flex justify-content-center animate__animated animate__fadeInUp">
+              <button class="btn bg-light px-5 py-4 d-flex justify-content-center">SHOP COLLECTION</button>
+          </div>
+        </div>
+
+      </div>
+      <div class="carousel-item">
+        <img src="images/banner-large-image2.jpg" class="d-block w-100" alt="bag2">
+        <div class="card-img-overlay">
+          <h1 class="card-title text-light text-center  animate__animated animate__fadeInUp"
+            style="font-size: 100px; font-family: sans-serif;">Unmatched <br>Craftemanship</h1>
+          <p class="card-text text-light text-center  animate__animated animate__fadeInUp mt-5"
+            style="font-size: 18px; font-family: sans-serif;">Sed condimentum ipsum, ultrices in aliquam ac hendrerit diam praesent. Ac dui convallis <br> elit odio eget a commodo. Commodo eget natoque aliquam vitae pellentesque euismod <br> suscipit id vulputate</p>
+      <div class=" d-flex justify-content-center animate__animated animate__fadeInUp">
+            <button class="btn bg-light px-5 py-4 d-flex justify-content-center">SHOP COLLECTION</button>
+        </div>
+      </div>
+    </div>
+    <div class="carousel-item">
+      <img src="images/banner-large-image3.jpg" class="d-block w-100" alt="bag3">
+      <div class="card-img-overlay">
+        <h1 class="card-title text-light text-center  animate__animated animate__fadeInUp"
+          style="font-size: 100px; font-family: sans-serif;">100% <br>Genuine<br> Leather</h1>
+        <p class="card-text text-light text-center  animate__animated animate__fadeInUp mt-5"
+          style="font-size: 18px; font-family: sans-serif;"">Sed condimentum ipsum, ultrices in aliquam ac hendrerit diam praesent. Ac dui convallis <br> elit odio eget a commodo. Commodo eget natoque aliquam vitae pellentesque euismod <br> suscipit id vulputate</p>
+   <div class=" d-flex justify-content-center animate__animated animate__fadeInUp">
+          <button class="btn bg-light px-5 py-4 d-flex justify-content-center">SHOP COLLECTION</button>
+      </div>
+    </div>
+    </div>
+    </div>
+    <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleAutoplaying"
+      data-bs-slide="prev">
+      <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+      <span class="visually-hidden">Previous</span>
+    </button>
+    <button class="carousel-control-next border-light " type="button" data-bs-target="#carouselExampleAutoplaying"
+      data-bs-slide="next">
+      <span class="carousel-control-next-icon" aria-hidden="true"></span>
+      <span class="visually-hidden">Next</span>
+    </button>
+    </div>
+  </section>
+  <section>
+    <div class="container">
+      <div class="row text-center g-5 animate__animated animate__fadeInLeft" style="font-size: 20px;">
+
+        <div class="col-12 col-md-6 col-lg-3 text-start">
+          <img src="images/svg1.png" width="60" class="mb-3" alt="img1">
+          <h4 class="fw-bold" style="font-family: sans-serif;font-size: 30px;">100% Genuine Leather</h4>
+          <p class="text-muted small">
+            At imperdiet dui accumsan sit amet nulla risus est ultricies quis.
+          </p>
+        </div>
+
+        <div class="col-12 col-md-6 col-lg-3 text-start">
+          <img src="images/svg-2.png" width="60" class="mb-3" alt="img2">
+          <h4 class="fw-bold" style="font-family: sans-serif;font-size: 30px;">Hand-Stitched Perfection</h4>
+          <p class="text-muted small">
+            At imperdiet dui accumsan sit amet nulla risus est ultricies quis.
+          </p>
+        </div>
+
+        <div class="col-12 col-md-6 col-lg-3 text-start">
+          <img src="images/message-circle-dots.png" width="60" class="mb-3" alt="img3">
+          <h4 class="fw-bold" style="font-family: sans-serif;font-size: 30px;">Minimalist</h4>
+          <p class="text-muted small">
+            At imperdiet dui accumsan sit amet nulla risus est ultricies quis.
+          </p>
+        </div>
+
+        <div class="col-12 col-md-6 col-lg-3 text-start">
+          <img src="images/mug-hot-solid.svg" width="60" class="mb-3" alt="img4">
+
+          <h4 class="fw-bold" style="font-family: sans-serif;font-size: 30px;">Functional Designs</h4>
+          <p class="text-muted small">
+            At imperdiet dui accumsan sit amet nulla risus est ultricies quis.
+          </p>
+        </div>
+
+        <div class="col-12 col-md-6 col-lg-3 text-start">
+          <img src="images/gift-solid.svg" width="60" class="mb-3" alt="img5">
+          <h4 class="fw-bold" style="font-family: sans-serif;font-size: 30px;">Ethically Crafted</h4>
+          <p class="text-muted small">
+            At imperdiet dui accumsan sit amet nulla risus est ultricies quis.
+          </p>
+        </div>
+
+        <div class="col-12 col-md-6 col-lg-3 text-start">
+          <img src="images/pizzia image.png" width="60" class="mb-3" alt="img6">
+          <h4 class="fw-bold" style="font-family: sans-serif;font-size: 30px;">Free Worldwide Shipping</h4>
+          <p class="text-muted small">
+            At imperdiet dui accumsan sit amet nulla risus est ultricies quis.
+          </p>
+        </div>
+
+        <div class="col-12 col-md-6 col-lg-3 text-start">
+          <img src="images/shop-solid.svg" width="60" class="mb-3" alt="img7">
+          <h4 class="fw-bold" style="font-family: sans-serif;font-size: 30px;">Easy Returns</h4>
+          <p class="text-muted small">
+            At imperdiet dui accumsan sit amet nulla risus est ultricies quis.
+          </p>
+        </div>
+
+        <div class="col-12 col-md-6 col-lg-3 text-start">
+          <img src="images/pen-to-square-solid.svg" width="60" class="mb-3" alt="img8">
+          <h4 class="fw-bold" style="font-family: sans-serif;font-size: 30px;">Sustainable</h4>
+          <p class="text-muted small">
+            At imperdiet dui accumsan sit amet nulla risus est ultricies quis.
+          </p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <section>
+
+    <div class="container-fluid">
+      <div class="row">
+        <div class="col-12 col-md-6 col-lg-4">
+          <div class="card bg-dark text-white">
+            <img src="images/category-banner-1.jpg" class="img-fluid" alt="Image">
+            <div class="card-img-overlay">
+              <h5 class="card-title" style="font-size: 40px;">FOR MEN</h5><br>
+
+              <p class="card-text" style="text-decoration: underline;">SHOP IT NOW</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-12 col-md-6 col-lg-4">
+          <div class="card bg-dark text-white">
+            <img src="images/category-banner-2.jpg" class="img-fluid" alt="Image">
+            <div class="card-img-overlay">
+              <h5 class="card-title" style="font-size: 40px;">FOR WOMEN</h5> <br>
+              <p class="card-text-bottom" style="text-decoration: underline;">SHOP IT NOW</p>
+            </div>
+
+          </div>
+        </div>
+
+        <div class="col-12 col-md-6 col-lg-4">
+          <div class="card bg-dark text-white">
+            <img src="images/category-banner-3.jpg" class="img-fluid" alt="Image">
+            <div class="card-img-overlay">
+              <h5 class="card-title" style="font-size: 40px;">FOR ACCESSORIES</h5> <br>
+
+              <p class="card-text" style="text-decoration: underline;">SHOP IT NOW</p>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+
+
+
+  </section>
+
+
+
+  <section>
+    <div class="container">
+      <h1 class="text-center" style="font-family: sans-serif; font-size: 80px;">Featured <br> Collection</h1>
+      <h5 class="text-center py-3">Handmade leather bags for any occassion</h5>
+      <div class="text-center mt-5" style="font-family: sans-serif; font-size: 20px;">
+        <a class="text-dark px-4" href="#">Best Sellers</a>
+        <a class="text-dark px-4" href="#">New Arrivals</a>
+        <a class="text-dark px-4" href="#">Best Reviewed</a>
+      </div>
+    </div>
+    <div class="container py-5">
+      <div class="row g-4">
+
+        <div class="col-12 col-sm-6 col-lg-3">
+          <div class="position-relative product-card">
+            <span class="wishlist-icon">♡</span>
+            <img src="images/product-thumb-1.jpg" class="img-fluid" alt="1">
+          </div>
+          <h5 class="product-title">Executive Briefcase</h5>
+          <p class="product-price">$265.00</p>
+          <button class="btn btn-dark btn-sm">ADD TO CART</button>
+        </div>
+
+
+        <div class="col-12 col-sm-6 col-lg-3">
+          <div class="product-card">
+            <span class="wishlist-icon">♡</span>
+            <img src="images/product-thumb-2.jpg" class="img-fluid" alt="2">
+          </div>
+          <h5 class="product-title">Minimalist Crossbody</h5>
+          <p class="product-price">$265.00</p>
+          <button class="btn btn-dark btn-sm">ADD TO CART</button>
+        </div>
+
+
+        <div class="col-12 col-sm-6 col-lg-3">
+          <div class="product-card">
+            <span class="wishlist-icon">♡</span>
+            <img src="images/product-thumb-3.jpg" class="img-fluid" alt="3">
+          </div>
+          <h5 class="product-title">Weekender Duffle</h5>
+          <p class="product-price">$375.00</p>
+          <button class="btn btn-dark btn-sm">ADD TO CART</button>
+        </div>
+
+
+        <div class="col-12 col-sm-6 col-lg-3">
+          <div class="product-card">
+            <span class="wishlist-icon">♡</span>
+            <img src="images/product-thumb-4.jpg" class="img-fluid" alt="4">
+          </div>
+          <h5 class="product-title">Classic Satchel</h5>
+          <p class="product-price">$345.00</p>
+          <button class="btn btn-dark btn-sm">ADD TO CART</button>
+        </div>
+
+        <div class="col-12 col-sm-6 col-lg-3">
+          <div class="position-relative product-card">
+            <span class="wishlist-icon">♡</span>
+            <img src="images/product-thumb-5.jpg" class="img-fluid" alt="1">
+          </div>
+          <h5 class="product-title">Executive Briefcase</h5>
+          <p class="product-price">$265.00</p>
+          <button class="btn btn-dark btn-sm">ADD TO CART</button>
+        </div>
+
+
+        <div class="col-12 col-sm-6 col-lg-3">
+          <div class="product-card">
+            <span class="wishlist-icon">♡</span>
+            <img src="images/product-thumb-6.jpg" class="img-fluid" alt="2">
+          </div>
+          <h5 class="product-title">Minimalist Crossbody</h5>
+          <p class="product-price">$265.00</p>
+          <button class="btn btn-dark btn-sm">ADD TO CART</button>
+        </div>
+
+
+        <div class="col-12 col-sm-6 col-lg-3">
+          <div class="product-card">
+            <span class="wishlist-icon">♡</span>
+            <img src="images/product-thumb-7.jpg" class="img-fluid" alt="3">
+          </div>
+          <h5 class="product-title">Weekender Duffle</h5>
+          <p class="product-price">$375.00</p>
+          <button class="btn btn-dark btn-sm">ADD TO CART</button>
+        </div>
+
+
+        <div class="col-12 col-sm-6 col-lg-3">
+          <div class="product-card">
+            <span class="wishlist-icon">♡</span>
+            <img src="images/product-thumb-13.jpg" class="img-fluid" alt="4">
+          </div>
+          <h5 class="product-title">Classic Satchel</h5>
+          <p class="product-price">$345.00</p>
+          <button class="btn btn-dark btn-sm">ADD TO CART</button>
+        </div>
+
+
+      </div>
+    </div>
+
+
+  </section>
+
+  <section>
+    <div class="container-fluid">
+      <div style="background-color:rgb(120, 92, 74) ; height: 400px;">
+        <h6 class="text-center text-light">Reviews</h6>
+        <h1 class="text-center text-light mt-5">"More than expected crazy soft,<br> flexible and best fitted white<br>
+          simple denim shirt."</h1>
+        <h4 class="text-center  text-light">casual way</h4>
+      </div>
+    </div>
+
+
+  </section>
+  <section>
+    <div class="container mt-5">
+      <div class="row">
+        <header>
+          <div class="col-12 col-md-4 mb-3">
+            <h1>Read Blog Posts</h1>
+          </div>
+          <div class="col-12 col-md-4 mb-3 ">
+            <a class="justify-content-end" href="#">View All</a>
+          </div>
+        </header>
+
+      </div>
+
+
+
+      <div class="row">
+        <div class="col-12 col-md-4 mb-3">
+          <div class="card">
+            <img class="card-img-top" src="images/post-image1.jpg" alt="Card image cap">
+            <div class="card-body">
+              <h5 class="card-text">Fashion / jul 11, 2022</h5>
+              <h5 class="card-title" style="font-size: 30px;">How to look outstanding in pastel</h5>
+              <p class="card-text">Dignissim lacus,turpis ut suspendisse vel tellus.Turpis purus,gravida
+                orci,fringilla...</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-12 col-md-4 mb-3">
+          <div class="card">
+            <img class="card-img-top" src="images/post-image2.jpg" alt="Card image cap">
+            <div class="card-body">
+              <h5 class="card-text">Fashion / jul 11, 2022</h5>
+              <h5 class="card-title" style="font-size: 30px;">Top 10 fashion trend for summer</h5>
+              <p class="card-text">Dignissim lacus,turpis ut suspendisse vel tellus.Turpis purus,gravida
+                orci,fringilla...</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-12 col-md-4 mb-3">
+          <div class="card">
+            <img class="card-img-top" src="images/post-image3.jpg" alt="Card image cap">
+            <div class="card-body">
+              <h5 class="card-text">Fashion / jul 11, 2022</h5>
+              <h5 class="card-title" style="font-size: 30px;">Crazy fashion with unique moment</h5>
+              <p class="card-text">Dignissim lacus,turpis ut suspendisse vel tellus.Turpis purus,gravida
+                orci,fringilla...</p>
+            </div>
+          </div>
+        </div>
+
+
+      </div>
+    </div>
+  </section>
+
+  <section
+    style="background-image:url(images/bg-newsletter.jpg); background-size: cover; background-attachment: fixed;">
+    <div class="container-fluid" style="height: 700px; top: 500px;">
+      <!-- <img src="images/bg-newsletter.jpg" alt="" width="100%"> -->
+      <div class="row justify-content-center">
+        <div class="col-lg-6 col-md-8" style="top: 100px;">
+          <h2 class="text-center text-light py-5" style="font-size: 50px;"></h2>
+
+          <div class="container" style="max-width: 100%;">
+            <h1 class=" text-center text-white mb-5 py-4" style=" font-size: 50px;">
+              SIGN UP FOR OUR NEWSLETTER
+            </h1>
+
+            <input type="email" class="form-control mb-3 p-3" placeholder="Your Email address">
+
+            <button class="btn w-100 p-3" style="background:#9c7760; color:white;">
+              SIGN UP
+            </button>
+          </div>
+
+
+        </div>
+      </div>
+    </div>
+
+  </section>
+
+  <section>
+    <div class="container-fluid bg-dark">
+      <div style="height: 700px;">
+        <h5 class="text-light text-center py-5">Follow us in Instagram</h5>
+
+
+        <div class="row text-center">
+
+
+          <div class="col-12 col-md-4 mb-3">
+            <img src="images/insta-item1.jpg" class="img-fluid" alt="Image" height="500" width="500">
+          </div>
+
+
+          <div class="col-12 col-md-4 mb-3">
+            <img src="images/insta-item2.jpg" class="img-fluid" alt="Image" height="500" width="500">
+          </div>
+
+
+          <div class="col-12 col-md-4 mb-3">
+            <img src="images/insta-item3.jpg" class="img-fluid" alt="Image" height="500" width="500">
+          </div>
+
+
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <section>
+    <div class="container-fluid bg-dark">
+      <div style="height: 400px;">
+        <div class="row">
+          <div class="col-12 col-sm-6 col-lg-3">
+            <img src="images/logo.svg" alt="">
+            <p class="text-light py-5" style="font-size: 18px;">Gravida massa volutpat aenean odio. Amet, turpis erat
+              nullam fringilla elementum diam in. Nisi, purus vitae, ultrices nunc. Sit ac sit suscipit hendrerit.</p>
+
+            <img src="images/facebook.svg" alt="facebook" height="30px">
+            <img src="images/twitter.svg" alt="twitter" height="30px">
+            <img src="images/youtube.svg" alt="youtube" height="30px">
+            <img src="images/pinterest.svg" alt="pinterest" height="30px">
+            <img src="images/instagram.svg" alt="instagram" height="30px">
+
+
+          </div>
+
+          <div class="col-12 col-sm-6 col-lg-3">
+            <h2 class="text-light ">Quick link</h2>
+            <br>
+            <h6 class="text-light">HOME</h6>
+            <h6 class="text-light">ABOUT</h6>
+            <h6 class="text-light">SERVICE</h6>
+            <h6 class="text-light">SINGLE ITEM</h6>
+            <h6 class="text-light">CONTACT</h6>
+          </div>
+
+          <div class="col-12 col-sm-6 col-lg-3">
+            <h2 class="text-light">HELP & INFO</h2><br>
+            <h6 class="text-light">TRACK YOUR ORDER</h6>
+            <h6 class="text-light">RETURNS + EXCHANGS</h6>
+            <h6 class="text-light">SHIPPING + DELIVERY</h6>
+            <h6 class="text-light">CONTACT US</h6>
+            <h6 class="text-light">FIND US EASY</h6>
+            <h6 class="text-light">FAQS</h6>
+          </div>
+
+          <div class="col-12 col-sm-6 col-lg-3">
+            <h2 class="text-light">CONTACT US</h2><br>
+            <h6 class="text-light">Do you have any questions or suggestions?</h6>
+            <h6 class="text-light">contact@yourcompany.com</h6><br>
+            <h6 class="text-light">Do you need support? Give us a call. +43 720 11 52 78</h6>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </section>
+  <footer class="bg-dark pt-3 pb-3 border-top">
+    
+<div>
+
+<div class="container-fluid d-flex justify-content-between align-items-center">
+
+ <h5 class="py-5 px-0 bg-dark text-light justify-content-start">Payment Option:<img src="images/visa-card.png" alt=""> <img
+              src="images/paypal-card.png" alt=""> <img src="images/master-card.png" alt=""></h5>
+
+<p class="mx-0 text-white  py-5 justify-content-end "> © Copyright 2025 Leo. All rights reserved. Design by TemplatesJungle</p>
+
+</div>
+
+</div>
+
+
+  </div>
+</footer>
+
+
+  
+</body>
+
+</html>
